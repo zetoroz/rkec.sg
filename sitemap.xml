@@ -2,43 +2,37 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://rkec.sg/</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://rkec.sg/guides/</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://rkec.sg/handyman-singapore/</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://rkec.sg/water-heater-installation-singapore/</loc>
-    <lastmod>2026-10-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://rkec.sg/termite-treatment-singapore/</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://rkec.sg/aircon-servicing-singapore/</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://rkec.sg/renovation-contractor-singapore/</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -145,12 +139,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://rkec.sg/guides/termite-treatment-cost-singapore/</loc>
-    <lastmod>2026-08-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://rkec.sg/guides/full-hdb-renovation-cost-breakdown/</loc>
     <lastmod>2026-08-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -247,12 +235,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://rkec.sg/guides/pest-control-price-singapore/</loc>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://rkec.sg/guides/door-installation-singapore/</loc>
     <lastmod>2026-08-22</lastmod>
     <changefreq>monthly</changefreq>
@@ -321,6 +303,30 @@
   <url>
     <loc>https://rkec.sg/guides/parquet-timber-varnish-singapore/</loc>
     <lastmod>2026-10-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rkec.sg/guides/toilet-seat-replacement-singapore/</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rkec.sg/guides/ceiling-fan-installation-cost-singapore/</loc>
+    <lastmod>2026-10-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rkec.sg/guides/glass-partition-sliding-wall-singapore/</loc>
+    <lastmod>2026-11-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rkec.sg/guides/office-furniture-installation-singapore/</loc>
+    <lastmod>2026-11-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
