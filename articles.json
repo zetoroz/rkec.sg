@@ -70,7 +70,7 @@
       "desc": "Costs by flat size, primer vs 2 coats, and the prep that makes paint last.",
       "category": "Painting",
       "date": "2026-07-02",
-      "modified": "2026-09-28",
+      "modified": "2026-12-08",
       "hero": "g-painting-hdb-flat-cost.jpg"
     },
     {
@@ -232,7 +232,7 @@
       "desc": "What a proper pre-move-in deep clean covers for a new BTO or resale flat.",
       "category": "Cleaning",
       "date": "2026-07-31",
-      "modified": "2026-08-01",
+      "modified": "2026-12-08",
       "hero": "g-move-in-cleaning-bto-resale.jpg"
     },
     {
@@ -436,7 +436,7 @@
       "desc": "Aircon gas top up in Singapore: the signs your aircon is low on gas, why it usually means a leak, R32 vs R410A, and a real $120 RK E&C top-up price.",
       "category": "Aircon",
       "date": "2026-11-20",
-      "modified": "2026-11-20",
+      "modified": "2026-12-08",
       "hero": "g-aircon-gas-top-up-cost-singapore.jpg"
     },
     {
@@ -465,6 +465,33 @@
       "date": "2026-11-29",
       "modified": "2026-11-29",
       "hero": "g-light-fitting-installation-singapore.jpg"
+    },
+    {
+      "slug": "post-renovation-cleaning-cost-singapore",
+      "title": "Post renovation cleaning: cost by flat type and what it covers",
+      "desc": "Post renovation cleaning in Singapore: prices by flat type, construction dust, splatter, tile haze and film, how it differs from move-in cleaning, and a checklist.",
+      "category": "Cleaning",
+      "date": "2026-12-10",
+      "modified": "2026-12-10",
+      "hero": "g-post-renovation-cleaning-cost-singapore.jpg"
+    },
+    {
+      "slug": "aircon-gas-leak-repair-singapore",
+      "title": "Aircon gas leak: signs, repair cost and why top ups waste money",
+      "desc": "How to tell if your aircon is leaking gas, what causes it, leak repair cost against a real $120 RK E&C gas top up, and R32 vs R410A.",
+      "category": "Aircon",
+      "date": "2026-12-17",
+      "modified": "2026-12-17",
+      "hero": "g-aircon-gas-leak-repair-singapore.jpg"
+    },
+    {
+      "slug": "condo-painting-services-singapore",
+      "title": "Condo painting: cost by bedroom count and MCST rules",
+      "desc": "Condo painting in Singapore: prices by unit size, MCST rules on hours, deposits and lift protection, paint choices, timeline and what a quote should include.",
+      "category": "Painting",
+      "date": "2026-12-24",
+      "modified": "2026-12-24",
+      "hero": "g-condo-painting-services-singapore.jpg"
     }
   ]
 }
